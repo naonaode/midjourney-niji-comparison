@@ -1,0 +1,13 @@
+# 忽略所有文件
+*
+
+# 但保留这些
+!.gitignore
+!index.html
+!README.md
+
+# 保留图片文件夹
+!niji 6/
+!niji 6/*.png
+!niji 7/
+!niji 7/*.png
